@@ -1,6 +1,6 @@
 # Visual Analytics for Execution Traces
 
-This is the introduction of the features of the visual analytics tool, jpf-visual. For information about building and running, please visit the [home page](https://bitbucket.org/qiyitang71/jpf-visual) of this repository. For information about design, please visit the [design page](https://bitbucket.org/qiyitang71/jpf-visual/wiki/Design%20of%20JPF%20Visual). 
+This is the introduction of the features of the visual analytics tool, jpf-visual. For information about building and running, please visit the [home page](https://github.com/qiyitang71/jpf-visual) of this repository. For information about design, please visit the [design page](https://github.com/qiyitang71/jpf-visual/wiki/Design-of-JPF-Visual). 
 
 
 
@@ -48,13 +48,13 @@ The panel on the right can show two views: an outline of the main tabular panel 
 
 This view shows the changes of the states of the threads in the error trace. If a thread is active in that transition, there is a bar, otherwise it is a relatively thin vertical line. There are three colours in the view: green, red and amber. A green bar shows that the corresponding thread is runnable. A red bar shows the corresponding thread is waiting/timed_waiting. An amber bar shows that the thread is LOCKED. In addition, when the thread state is NEW/TERMINATED, the bar is blank.   
 
-![thread_state.png](https://bitbucket.org/repo/Eg6popR/images/574848402-thread_state.png)
+![thread_state.png](https://raw.githubusercontent.com/qiyitang71/jpf-visual/master/img/thread_state.png)
 
 The user can click the transition range in the thread state view, a blue arrow will appear on the left to indicate the user's selection. Meanwhile, the main panel will scroll to top the corresponding transition range the user selects. 
 
 ##Future Work
-* Copy multiple lines in the main panel. See also [Issue #14](https://bitbucket.org/qiyitang71/jpf-visual/issues/14/copy-part-of-error-trace-text-to-clipboard).
+* Copy multiple lines in the main panel. See also [Issue #14](https://github.com/qiyitang71/jpf-visual/issues/14).
 
-* The outline view can be implemented in the way that the width fits with the right panel and we can scroll the outline view. See [Issue #33](https://bitbucket.org/qiyitang71/jpf-visual/issues/33/blue-rectangle-selection-in-world-map-does).
+* The outline view can be implemented in the way that the width fits with the right panel and we can scroll the outline view. See [Issue #33](https://github.com/qiyitang71/jpf-visual/issues/33).
 
 * Add more "zoom levels" for transitions, such as low-level view with bytecode instructions. Noted that in the current main panel, instructions without sources are always hidden, multiple zoom levels would allow a more consistent representation of transition ranges without sources.
